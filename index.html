@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Резюме · Автоматизация и оптимизация</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f8f7f3;color:#222422;font:17px/1.55 Arial,sans-serif;max-width:1160px;padding:0 5% 50px}
+header,footer,button{display:flex;align-items:center;gap:12px}
+header,footer{padding:24px 0;border-bottom:1px solid #bcbdb7}
+header{font:bold 14px monospace;text-transform:uppercase;letter-spacing:2px}
+i{width:18px;height:18px;background:repeating-linear-gradient(90deg,#ef5925 0 4px,transparent 4px 7px);transform:skew(-20deg);margin-left:3px}
+button{margin-left:auto;background:none;color:inherit;border:1px solid #bcbdb7;border-radius:30px;padding:10px 16px;font:14px Arial;cursor:pointer}button:hover{background:#222;color:white}
+section{position:relative;isolation:isolate;padding:6% 0}
+h1{font-size:clamp(35px,6vw,76px);line-height:1.04;letter-spacing:-.065em;margin:0 0 28px}
+span{color:#c74112}p{max-width:61%;margin:14px 0 0}
+#art{position:absolute;right:-2%;width:40%;top:50%;transform:translateY(-50%);z-index:-1}
+h2{font-size:29px;letter-spacing:-1px;margin:0 0 18px}
+ol{display:grid;grid-template-columns:1fr 1fr;gap:0 5%;padding:0;margin:0 0 32px;list-style:none;counter-reset:n}
+li{border-top:1px solid #cecec7;padding:15px 0;display:flex;gap:18px;align-items:baseline;counter-increment:n}
+li:before{content:counter(n,decimal-leading-zero);color:#b73a10;font:14px monospace}
+footer{border:0;background:#242522;color:white;padding:22px 26px;border-radius:12px}footer:before{content:'↗';color:#ff7841;font-size:27px}
+@media(max-width:760px){body{font-size:16px}ol{grid-template-columns:1fr}p{max-width:none}#art{position:static;transform:none;display:block;width:55%;margin:auto}h1{font-size:9.7vw;margin-bottom:8px}section{padding:32px 0}footer{align-items:flex-start}}
+@media print{body{font-size:11pt;padding:0}button{display:none}h1{font-size:36pt}section{padding:20px 0}li{padding:8px 0}footer{background:none;color:black;padding:0}ol{margin-bottom:12px}}
+</style>
+<header><i></i>Резюме<button onclick="window.print()"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v10m-4-4 4 4 4-4M1 11v4h14v-4"/></svg>Печать / PDF</button></header>
+<main><section><h1>Автоматизация<br><span>и оптимизация</span></h1>
+<svg id="art" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="#272824" stroke-width="1.35"></svg>
+<script>
+const art=document.getElementById('art');
+for(let j=0;j<112;j++){
+ const t=j*Math.PI/56, e=document.createElementNS(art.namespaceURI,'ellipse');
+ e.setAttribute('rx',60+19*Math.sin(3*t));e.setAttribute('ry',31);
+ e.setAttribute('transform','translate('+(115*Math.cos(t))+' '+(104*Math.sin(t)+24*Math.cos(2*t))+') rotate('+(t*90/Math.PI+36)+')');
+ if(j>75&&j<98)e.setAttribute('stroke','#ef5925');art.append(e)
+}
+</script>
+<h2>О себе</h2><p>Продвинутый пользователь ПК с техническим и аналитическим складом ума. Увлекаюсь автоматизацией и оптимизацией процессов, люблю находить неэффективные решения и совершенствовать их. Стремлюсь сокращать количество рутинных действий и повышать производительность.</p><p>Активно использую искусственный интеллект для решения технических задач, анализа информации, разработки, тестирования и поиска ошибок. Способен самостоятельно осваивать новые инструменты и технологии.</p></section>
+<h2>Ключевые качества</h2><ol><li>Аналитическое и системное мышление.</li><li>Высокий уровень владения ПК.</li><li>Способность к самостоятельному обучению.</li><li>Внимательность к деталям.</li><li>Умение анализировать и решать технические проблемы.</li><li>Стремление к автоматизации и оптимизации.</li><li>Умение формулировать технические задания.</li><li>Настойчивость в достижении результата.</li></ol></main>
+<footer>Заинтересован в профессиональном развитии в сфере искусственного интеллекта.</footer></html>
